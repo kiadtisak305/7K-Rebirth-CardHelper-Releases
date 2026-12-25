@@ -83,11 +83,9 @@
 
             <a
               class="btn-secondary"
-              href="https://github.com/kiadtisak305/7K-Rebirth-CardHelper-Releases/releases"
-              target="_blank"
-              rel="noopener"
+              href="#install"
             >
-              ดูเวอร์ชันทั้งหมดบน GitHub
+              วิธีติดตั้งและใช้งาน
             </a>
           </div>
 
@@ -263,10 +261,51 @@
             <li>เพิ่มหน้า Welcome และหน้าเลือกโฟลเดอร์ติดตั้งในตัวติดตั้ง <code>Setup.exe</code></li>
             <li>รวม .NET 10 Runtime ไว้ในตัวติดตั้ง (รองรับ Windows 10/11 64-bit)</li>
           </ul>
-          <div class="release-foot">
-            <a id="releasePageLink" href="https://github.com/kiadtisak305/7K-Rebirth-CardHelper-Releases/releases/tag/v1.1.0" target="_blank" rel="noopener">ดูรายละเอียดบน GitHub Releases →</a>
-          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Older Versions Section (at very bottom) -->
+    <section class="section old-versions-section" id="old-versions">
+      <div class="container narrow">
+        <details class="old-versions-box">
+          <summary class="old-versions-summary">
+            <div class="old-versions-heading">
+              <span class="old-versions-title">ดาวน์โหลดเวอร์ชันเก่า</span>
+              <span class="old-versions-subtitle">สำหรับกรณีที่ต้องการย้อนกลับไปใช้เวอร์ชันก่อนหน้า</span>
+            </div>
+            <div class="old-versions-right">
+              <span class="old-versions-count" id="oldVersionsCount">1 เวอร์ชัน</span>
+              <svg class="old-versions-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </div>
+          </summary>
+
+          <div class="old-version-list" id="oldVersionList">
+            <div class="old-version-item">
+              <div class="old-version-info">
+                <div class="old-version-meta">
+                  <span class="old-version-tag">v1.0.0</span>
+                  <span class="old-version-size">35.9 MB</span>
+                  <span class="old-version-date">18 ธันวาคม 2569</span>
+                </div>
+                <div class="old-version-file">7K_Rebirth_CardHelper_Setup_v1.0.0.exe</div>
+                <ul class="old-version-notes">
+                  <li>เวอร์ชันเริ่มต้นพร้อมตัวติดตั้งแบบรวม .NET 10 (Windows 10/11 64-bit)</li>
+                  <li>ตรวจจับกระดาน 3×8 อัตโนมัติ รองรับโหมด 30/60 FPS (ยังไม่มีระบบเช็คอัพเดทในโปรแกรม)</li>
+                </ul>
+              </div>
+              <a
+                class="btn-download-sm"
+                href="https://github.com/kiadtisak305/7K-Rebirth-CardHelper-Releases/releases/download/v1.0.0/7K_Rebirth_CardHelper_Setup_v1.0.0.exe"
+                rel="noopener"
+              >
+                ดาวน์โหลด v1.0.0
+              </a>
+            </div>
+          </div>
+        </details>
       </div>
     </section>
   </main>
@@ -282,7 +321,7 @@
         เครื่องมือพัฒนาส่วนตัว ไม่เกี่ยวข้องกับผู้พัฒนาเกมอย่างเป็นทางการ
       </p>
       <div class="footer-links">
-        <a href="https://github.com/kiadtisak305/7K-Rebirth-CardHelper-Releases/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="#old-versions">เวอร์ชันเก่า</a>
       </div>
     </div>
   </footer>
